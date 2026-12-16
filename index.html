@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Fallback CSP for hosts that can't send headers. Real headers live in _headers / vercel.json. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; form-action 'self'; base-uri 'self'; object-src 'none'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Don Miguel Taquerías | Breakfast tacos from 6 AM on S Austin Ave, Georgetown TX</title>
+  <meta name="description" content="Handmade tortillas and breakfast tacos from 6 AM at 1911 S Austin Ave, Georgetown, Texas. See the menu, today's hours, and call ahead for pickup.">
+  <meta name="theme-color" content="#13277d">
+  <meta property="og:title" content="Don Miguel Taquerías, Georgetown">
+  <meta property="og:description" content="Breakfast tacos on handmade tortillas, from 6 AM on South Austin Ave.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/unbounded-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js"></script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Restaurant","name":"Don Miguel Taquerías","telephone":"+1-512-521-1216","servesCuisine":["Mexican","Breakfast tacos"],"priceRange":"$","address":{"@type":"PostalAddress","streetAddress":"1911 S Austin Ave","addressLocality":"Georgetown","addressRegion":"TX","postalCode":"78626","addressCountry":"US"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"06:00","closes":"15:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"07:00","closes":"13:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Sunday","opens":"08:00","closes":"13:00"}]}</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <aside class="demo-bar" aria-label="Demo notice"><p>Demo concept, not the shop's official site. Items marked <span class="guess">*</span> are placeholders to confirm with Don Miguel.</p></aside>
+  <p class="notice" data-notice hidden></p>
+
+  <header class="site-header" data-header>
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="Don Miguel Taquerías, home">
+        <img src="assets/img/favicon.svg" alt="" width="38" height="38">
+        <span>Don Miguel<small>Taquerías</small></span>
+      </a>
+      <a class="status" href="#hours" data-status><span class="dot" aria-hidden="true"></span><span data-status-text>Open from 6 AM weekdays</span></a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+        <span class="visually-hidden">Menu</span><span class="bars" aria-hidden="true"></span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Primary" data-nav>
+        <ul role="list">
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#hours">Hours</a></li>
+          <li><a href="#call-ahead">Call ahead</a></li>
+          <li><a class="btn btn-sun" href="tel:+15125211216">Call (512) 521-1216</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="kicker reveal">1911 S Austin Ave · Georgetown, TX</p>
+          <h1 id="hero-title" class="reveal">Tacos<br>de <span class="sun-word">desayuno</span><br>by 6 AM.</h1>
+          <p class="lede reveal">Fresh tortillas pressed by hand, eggs on the plancha, and a friendly hello from the family that runs the counter. Here's the whole menu and today's hours, so you know what's cooking before you pull in.</p>
+          <div class="actions reveal">
+            <a class="btn btn-sun" href="#menu">See the menu</a>
+            <a class="btn btn-line" href="#call-ahead">Call ahead for pickup</a>
+          </div>
+        </div>
+        <div class="hero-art reveal">
+          <!-- IMAGE SLOT: replace with the shop's own taco photo from Google Maps / Facebook -->
+          <img class="sun-disc" src="assets/img/sunrise.svg" width="600" height="600" alt="Illustration of a breakfast taco under a rising sun">
+          <p class="stamp" aria-hidden="true"><b>6:00</b>AM</p>
+        </div>
+      </div>
+      <div class="ticker" data-marquee>
+        <button class="ticker-btn" type="button" aria-pressed="false" data-marquee-toggle>Pause</button>
+        <div class="ticker-track" aria-hidden="true">
+          <span>Huevo con chorizo</span><span>Bacon &amp; egg</span><span>Papa con huevo</span><span>Fajita de pollo</span><span>Barbacoa</span><span>Tortillas hechas a mano</span>
+          <span>Huevo con chorizo</span><span>Bacon &amp; egg</span><span>Papa con huevo</span><span>Fajita de pollo</span><span>Barbacoa</span><span>Tortillas hechas a mano</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Don Miguel by the numbers">
+      <div class="wrap stats-grid">
+        <div class="stat reveal"><p class="num"><span data-count="4.9" data-decimals="1">4.9</span><span class="unit">★</span></p><p>Google rating</p></div>
+        <div class="stat reveal"><p class="num"><span data-count="100" data-suffix="+">100+</span></p><p>Google reviews</p></div>
+        <div class="stat reveal"><p class="num"><span data-count="6">6</span><span class="unit">AM</span></p><p>Weekday open</p></div>
+        <div class="stat reveal"><p class="num"><span data-count="100" data-suffix="%">100%</span></p><p>Handmade tortillas</p></div>
+      </div>
+    </section>
+
+    <section class="menu" id="menu" aria-labelledby="menu-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2 id="menu-title">The menu</h2>
+          <p>Every taco comes on a fresh flour or corn tortilla. Breakfast is served all day; lunch plates start at 11.</p>
+        </div>
+        <div class="tabs" data-tabs data-tabs-auto="time">
+          <div class="tablist reveal" role="tablist" aria-label="Menu">
+            <button role="tab" id="tab-bk" aria-controls="panel-bk" aria-selected="true" data-from="00:00" data-to="11:00">Desayuno <small>all day</small></button>
+            <button role="tab" id="tab-ln" aria-controls="panel-ln" aria-selected="false" tabindex="-1" data-from="11:00" data-to="23:59">Lunch <small>from 11 AM</small></button>
+            <button role="tab" id="tab-dr" aria-controls="panel-dr" aria-selected="false" tabindex="-1">Drinks &amp; extras</button>
+          </div>
+          <p class="tabs-note" data-tabs-note data-alt="It's past 11, so we opened the lunch menu for you."></p>
+
+          <div class="panel" role="tabpanel" id="panel-bk" aria-labelledby="tab-bk" tabindex="0">
+            <ul class="tickets" role="list">
+              <li class="ticket reveal"><h3>Bacon &amp; egg</h3><p>Crispy bacon, scrambled eggs, cheese on request.</p><p class="price">$3.25<span class="guess">*</span></p></li>
+              <li class="ticket reveal"><h3>Chorizo &amp; egg</h3><p>House chorizo cooked down with eggs. A regular favorite.</p><p class="price">$3.25<span class="guess">*</span></p></li>
+              <li class="ticket reveal"><h3>Sausage &amp; egg</h3><p>Breakfast sausage and eggs on a hot tortilla.</p><p class="price">$3.25<span class="guess">*</span></p></li>
+              <li class="ticket reveal"><h3>Potato &amp; egg</h3><p>Papas, eggs and a little onion. Add cheese or bacon.</p><p class="price">$3.00<span class="guess">*</span></p></li>
+              <li class="ticket reveal"><h3>Bean &amp; cheese</h3><p>Refried beans, melted cheese. Simple and filling.</p><p class="price">$2.75<span class="guess">*</span></p></li>
+              <li class="ticket reveal"><h3>Migas</h3><p>Eggs scrambled with crispy tortilla strips, tomato and onion.</p><p class="price">$3.50<span class="guess">*</span></p></li>
+            </ul>
+          </div>
+          <div class="panel" role="tabpanel" id="panel-ln" aria-labelledby="tab-ln" tabindex="0" hidden>
+            <ul class="tickets" role="list">
+              <li class="ticket reveal"><h3>Fajita de pollo</h3><p>Grilled chicken fajita with onions and peppers.</p><p class="price">$3.75<span class="guess">*</span></p></li>
+              <li class="ticket reveal"><h3>Barbacoa</h3><p>Slow-cooked and tender. Weekend favorite.</p><p class="price">$3.75<span class="guess">*</span></p></li>
+              <li class="ticket reveal"><h3>Carne guisada</h3><p>Beef stewed in its own gravy, Texas style.</p><p class="price">$3.75<span class="guess">*</span></p></li>
+              <li class="ticket reveal"><h3>Taco plate</h3><p>Three tacos with rice and beans.</p><p class="price">$11.99<span class="guess">*</span></p></li>
+            </ul>
+          </div>
+          <div class="panel" role="tabpanel" id="panel-dr" aria-labelledby="tab-dr" tabindex="0" hidden>
+            <ul class="tickets" role="list">
+              <li class="ticket reveal"><h3>Coffee</h3><p>Hot, black, refills while you wait.</p><p class="price">$1.75<span class="guess">*</span></p></li>
+              <li class="ticket reveal"><h3>Agua fresca</h3><p>Ask what's in the jar today.</p><p class="price">$3.00<span class="guess">*</span></p></li>
+              <li class="ticket reveal"><h3>Extra cheese, avocado or salsa</h3><p>Salsa verde and roja on the side, always.</p><p class="price">$0.50<span class="guess">*</span></p></li>
+            </ul>
+          </div>
+        </div>
+        <p class="fine">Menu items come from customer reviews. Prices marked <span class="guess">*</span> are placeholders until the shop confirms its real board.</p>
+      </div>
+    </section>
+
+    <section class="why" aria-labelledby="why-title">
+      <div class="wrap why-grid">
+        <h2 id="why-title" class="reveal">What regulars keep saying</h2>
+        <ul class="quotes" role="list">
+          <li class="reveal"><p class="q">The owner greets you like family.</p><p class="src">Common theme in Google reviews</p></li>
+          <li class="reveal"><p class="q">Tacos come out fast and well seasoned.</p><p class="src">Common theme in Google reviews</p></li>
+          <li class="reveal"><p class="q">Handmade tortillas make the trip worth it.</p><p class="src">Common theme in Google reviews</p></li>
+          <li class="reveal"><p class="q">Grab a bench outside and eat while it's hot.</p><p class="src">Common theme in Google reviews</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="hours" id="hours" aria-labelledby="hours-title">
+      <div class="wrap hours-grid">
+        <div class="reveal">
+          <h2 id="hours-title">Hours</h2>
+          <div class="live" data-live>
+            <p class="live-state" data-live-state>Open from 6 AM on weekdays</p>
+            <p data-live-sub>Times shown in Georgetown (Central) time.</p>
+          </div>
+          <table class="week" data-week>
+            <caption class="visually-hidden">Weekly hours</caption>
+            <tbody>
+              <tr data-day="mon"><th scope="row">Monday</th><td>6 AM – 3 PM</td></tr>
+              <tr data-day="tue"><th scope="row">Tuesday</th><td>6 AM – 3 PM</td></tr>
+              <tr data-day="wed"><th scope="row">Wednesday</th><td>6 AM – 3 PM</td></tr>
+              <tr data-day="thu"><th scope="row">Thursday</th><td>6 AM – 3 PM</td></tr>
+              <tr data-day="fri"><th scope="row">Friday</th><td>6 AM – 3 PM</td></tr>
+              <tr data-day="sat"><th scope="row">Saturday</th><td>7 AM – 1 PM</td></tr>
+              <tr data-day="sun"><th scope="row">Sunday</th><td>8 AM – 1 PM</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="visit reveal">
+          <h3>Find us</h3>
+          <address>1911 S Austin Ave<br>Georgetown, TX 78626</address>
+          <p>On South Austin Avenue, south of the Square. Look for the benches out front.</p>
+          <div class="actions">
+            <a class="btn btn-sun" href="https://www.google.com/maps/search/?api=1&amp;query=Don+Miguel+Taquerias+1911+S+Austin+Ave+Georgetown+TX" rel="noopener noreferrer" target="_blank">Directions<span class="visually-hidden"> (opens Google Maps in a new tab)</span></a>
+            <a class="btn btn-line light" href="tel:+15125211216">(512) 521-1216</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="call-ahead" id="call-ahead" aria-labelledby="ca-title">
+      <div class="wrap ca-grid">
+        <div class="reveal">
+          <h2 id="ca-title">Ordering a dozen for the office?</h2>
+          <p>Send it ahead and we'll have it wrapped and waiting. For anything today, calling is fastest.</p>
+          <p class="big-tel"><a href="tel:+15125211216">(512) 521-1216</a></p>
+        </div>
+        <form class="form reveal" data-form data-success="Thanks! On the live site the shop would text you to confirm. This demo didn't send anything." novalidate>
+          <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" maxlength="80" required data-rule="name" aria-describedby="f-name-err"><span class="field-err" id="f-name-err" aria-live="polite"></span></div>
+          <div class="field"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" required data-rule="phone" aria-describedby="f-phone-err"><span class="field-err" id="f-phone-err" aria-live="polite"></span></div>
+          <div class="field"><label for="f-date">Pickup day</label><input id="f-date" name="date" type="date" required data-rule="future" aria-describedby="f-date-err"><span class="field-err" id="f-date-err" aria-live="polite"></span></div>
+          <div class="field"><label for="f-time">Pickup time</label><input id="f-time" name="time" type="time" min="06:00" max="14:30" step="900" required data-rule="required" aria-describedby="f-time-err"><span class="field-err" id="f-time-err" aria-live="polite"></span></div>
+          <div class="field full"><label for="f-order">What would you like?</label><textarea id="f-order" name="order" rows="4" maxlength="1000" required data-rule="required" aria-describedby="f-order-err" placeholder="e.g. 6 chorizo & egg, 6 bacon & egg, flour"></textarea><span class="field-err" id="f-order-err" aria-live="polite"></span></div>
+          <div class="hp" aria-hidden="true"><label for="f-web">Leave empty</label><input id="f-web" name="website" tabindex="-1" autocomplete="off"></div>
+          <button class="btn btn-sun full" type="submit">Send my order</button>
+          <p class="form-status full" data-form-status role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <p class="wordmark" aria-hidden="true">Don Miguel</p>
+      <p>Don Miguel Taquerías · 1911 S Austin Ave, Georgetown, TX 78626 · <a href="tel:+15125211216">(512) 521-1216</a></p>
+      <p class="small">Demo concept built <span data-year>2026</span> to show the shop what a site could look like. Hours from the public Google listing (Dec 2026). Fonts: Unbounded &amp; Figtree (SIL OFL).</p>
+    </div>
+  </footer>
+</body>
+</html>
